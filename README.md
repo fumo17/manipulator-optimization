@@ -1,1 +1,1 @@
-# manipulator-optimization
+# double pendulum
